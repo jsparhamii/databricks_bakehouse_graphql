@@ -1,0 +1,22 @@
+# FastAPI and ASGI server
+fastapi
+uvicorn[standard]
+
+# GraphQL
+strawberry-graphql[fastapi]
+
+# Databricks SQL Connector
+databricks-sql-connector
+
+# Databricks SDK (for profile-based authentication)
+databricks-sdk
+
+# Environment management
+python-dotenv
+
+# CORS support
+python-multipart
+
+# Type hints
+pydantic
+pydantic-settings
